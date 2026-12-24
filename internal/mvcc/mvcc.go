@@ -5,6 +5,7 @@ type Version struct {
 	Timestamp   int64
 	Value       string
 	IsTombstone bool
+	ExpiresAt   int64
 }
 
 func AddVersion(versions []Version, newVer Version, maxVersions int) []Version {
